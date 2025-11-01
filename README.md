@@ -1,7 +1,7 @@
 # Control System Engineering Lab | MATLAB Simulations 
 
 **Course:** Sessional on Control System Engineering (EEE-4122)  
-**Program:** BSc in Electrical and Electronic Engineering (EEE)  
+**Program:** B.Sc. in Electrical and Electronic Engineering (EEE)  
 **Institution:** Pabna University of Science and Technology (PUST), Bangladesh  
 **Semester:** 4th Year 1st Semester  
 
